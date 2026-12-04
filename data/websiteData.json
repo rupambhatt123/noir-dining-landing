@@ -1,0 +1,341 @@
+{
+  "common": {
+    "siteName": "Noir Dining",
+    "phone": "+1 000 000 000",
+    "email": "info@noirdining.com",
+    "address": "123 Riverside Avenue, Downtown, New York, NY 10001, USA",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "twitter": "https://twitter.com",
+      "linkedin": "https://linkedin.com",
+      "youtube": "https://youtube.com"
+    }
+  },
+  "categories": {
+    "Restaurant": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "NoirHeader1",
+            "Footer": "NoirFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Banner", "component": "NoirBanner1" },
+                { "key": "About", "component": "NoirAbout1" },
+                { "key": "Menu", "component": "NoirMenu1" },
+                { "key": "Team", "component": "NoirTeam1" },
+                { "key": "Gallery", "component": "NoirGallery1" },
+                { "key": "Testimonials", "component": "NoirTestimonials1" },
+                { "key": "Blog", "component": "NoirBlog1" },
+                { "key": "Reservation", "component": "NoirReservation1" },
+                { "key": "Contact", "component": "NoirContact1" }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "Header": {
+          "variants": {
+            "NoirHeader1": {
+              "logoImage": "/logo.png",
+              "logoText": "NOIR",
+              "tagline": "DINING",
+              "navLinks": [
+                { "title": "Home", "path": "#hero" },
+                { "title": "About Us", "path": "#about" },
+                { "title": "Our Menu", "path": "#menu" },
+                { "title": "Our Chefs", "path": "#chefs" },
+                { "title": "Gallery", "path": "#gallery" },
+                { "title": "Testimonials", "path": "#testimonials" },
+                { "title": "Blog", "path": "#blog" },
+                { "title": "Contact Us", "path": "#contact" }
+              ],
+              "ctaButton": {
+                "text": "BOOK A TABLE",
+                "path": "#reservation"
+              }
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "NoirBanner1": {
+              "logoImage": "/logo.webp",
+              "logoText": "NOIR",
+              "tagline": "DINING",
+              "backgroundImage": "/hero.webp",
+              "badge": "SWEET INDULGENCE",
+              "title": "EXQUISITE TASTE",
+              "subtitle": "Where culinary artistry meets timeless luxury in every detail.",
+              "ctaButton": {
+                "text": "BOOK A TABLE",
+                "path": "#reservation"
+              },
+              "secondaryButton": {
+                "text": "Explore Menu",
+                "path": "#menu"
+              }
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "NoirAbout1": {
+              "badge": "REFRESH YOUR TASTE BUDS",
+              "titleLine1": "Enjoy An",
+              "titleHighlight": "Exceptional",
+              "titleLine2": "Journey of Taste",
+              "description": "We see our customers as invited guests to a party, and we are the hosts. It's our job every day to make every important aspect of the customer experience a little bit better.",
+              "imagePrimary": "/s1.webp",
+              "imageSecondary": "/s1.webp",
+              "counters": [
+                { "id": 1, "value": "10+", "label": "Years of Excellence" },
+                { "id": 2, "value": "50+", "label": "Signature Dishes" },
+                { "id": 3, "value": "10K+", "label": "Happy Guests" }
+              ]
+            }
+          }
+        },
+        "Menu": {
+          "variants": {
+            "NoirMenu1": {
+              "badge": "CURATED SELECTION",
+              "title": "OUR",
+              "titleHighlight": "MENU",
+              "items": [
+                {
+                  "id": 1,
+                  "category": "STARTERS",
+                  "name": "Purple Corn Tostada",
+                  "price": "$36",
+                  "desc": "Ricotta, goat cheese, beetroot and datterini."
+                },
+                {
+                  "id": 2,
+                  "category": "STARTERS",
+                  "name": "Wild Mushroom Arancini",
+                  "price": "$18",
+                  "desc": "Porcini purée, aged parmesan, fresh basil."
+                },
+                {
+                  "id": 3,
+                  "category": "MAIN COURSES",
+                  "name": "Salt Aged Sirloin Steak",
+                  "price": "$42",
+                  "desc": "Served with a parsley and pickled walnut salad."
+                },
+                {
+                  "id": 4,
+                  "category": "MAIN COURSES",
+                  "name": "Grilled Barramundi",
+                  "price": "$39",
+                  "desc": "Roasted potato, wild rocket, pickled ginger."
+                },
+                {
+                  "id": 5,
+                  "category": "DESSERTS",
+                  "name": "Basque Cheesecake",
+                  "price": "$17",
+                  "desc": "Puff pastry, poached rhubarb, cheesecake mousse."
+                },
+                {
+                  "id": 6,
+                  "category": "DESSERTS",
+                  "name": "Classic Tiramisu",
+                  "price": "$15",
+                  "desc": "Espresso-soaked ladyfingers, whipped mascarpone."
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "NoirTeam1": {
+              "badge": "CULINARY MASTERS",
+              "title": "OUR",
+              "titleHighlight": "CHEFS",
+              "members": [
+                {
+                  "id": 1,
+                  "name": "Daniel Foster",
+                  "role": "Executive Chef",
+                  "image": "/chef1.jpg",
+                  "bio": "Passionate about modern culinary art with 12+ years across Michelin-star kitchens."
+                },
+                {
+                  "id": 2,
+                  "name": "Liam Carter",
+                  "role": "Sous Chef",
+                  "image": "/chef2.webp",
+                  "bio": "Specializes in modern European cuisine with seasonal ingredients and artistic plating."
+                },
+                {
+                  "id": 3,
+                  "name": "Sophia Bennett",
+                  "role": "Head Sommelier",
+                  "image": "/chef1.jpg",
+                  "bio": "Curating rare vintages and botanical pairings for every course."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "NoirGallery1": {
+              "badge": "VISUAL JOURNEY",
+              "title": "OUR",
+              "titleHighlight": "GALLERY",
+              "items": [
+                { "id": 1, "title": "Signature Cocktail", "image": "/r.webp" },
+                { "id": 2, "title": "Appetizers Platter", "image": "/rm.webp" },
+                { "id": 3, "title": "Grand Dining Hall", "image": "/rm2.webp" },
+                { "id": 4, "title": "Artisanal Dessert", "image": "/rm3.webp" },
+                { "id": 5, "title": "Gourmet Main Course", "image": "/rm5.webp" },
+                { "id": 6, "title": "Velvet Lounge", "image": "/rm6.webp" }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "NoirTestimonials1": {
+              "badge": "WHAT OUR GUESTS SAY",
+              "title": "GUEST",
+              "titleHighlight": "TESTIMONIALS",
+              "items": [
+                {
+                  "id": 1,
+                  "name": "Claire De Roche",
+                  "role": "Food & Wine Critic",
+                  "avatar": "/chef1.jpg",
+                  "quote": "An extraordinary culinary voyage. The wine pairings and attentiveness of the team made our evening unforgettable."
+                },
+                {
+                  "id": 2,
+                  "name": "Priya Sharma",
+                  "role": "Verified Guest",
+                  "avatar": "/t1.jpg",
+                  "quote": "Amazing food, beautiful ambience and excellent service! Every dish was full of authentic flavours."
+                },
+                {
+                  "id": 3,
+                  "name": "Rahul Mehta",
+                  "role": "Verified Guest",
+                  "avatar": "/chef2.webp",
+                  "quote": "One of the best dining experiences I have had. The attention to detail in every plate is remarkable."
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "NoirBlog1": {
+              "badge": "OUR BLOG",
+              "title": "LATEST FROM",
+              "titleHighlight": "OUR KITCHEN",
+              "posts": [
+                {
+                  "id": 1,
+                  "title": "À LA FLAMICHE",
+                  "date": "MAR. 10, 2026",
+                  "category": "FOOD & RECIPES",
+                  "description": "Exploring the delicate balance of caramelized leeks, flaky pastry, and aged French cream.",
+                  "image": "/rm.webp"
+                },
+                {
+                  "id": 2,
+                  "title": "VIN DE BORDEAUX",
+                  "date": "MAR. 21, 2026",
+                  "category": "DINING EXPERIENCE",
+                  "description": "How our sommelier pairs bold Bordeaux vintages with slow-braised evening specials.",
+                  "image": "/r.webp"
+                },
+                {
+                  "id": 3,
+                  "title": "THE ART OF PLATING",
+                  "date": "APR. 05, 2026",
+                  "category": "CHEF'S SPECIAL",
+                  "description": "Behind the scenes with our culinary team on transforming fresh produce into visual art.",
+                  "image": "/rm2.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Reservation": {
+          "variants": {
+            "NoirReservation1": {
+              "badge": "RESERVATION DESK",
+              "title": "BOOK A",
+              "titleHighlight": "TABLE",
+              "description": "Select your preferred date and party size to experience culinary excellence crafted just for you.",
+              "namePlaceholder": "Your Name",
+              "buttonText": "Confirm Table",
+              "successTitle": "Reservation Confirmed",
+              "successMessage": "Our concierge will confirm your table shortly."
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "NoirContact1": {
+              "badge": "CONTACT US",
+              "title": "GET IN",
+              "titleHighlight": "TOUCH",
+              "description": "Have a private event inquiry or special dietary request? Reach out to our hospitality team.",
+              "address": "123 Riverside Avenue, Downtown, New York, NY 10001, USA",
+              "phone": "+1 000 000 000",
+              "email": "info@noirdining.com",
+              "hours": "Tue – Sun: 12:00 PM – 11:30 PM",
+              "namePlaceholder": "Your Name",
+              "emailPlaceholder": "Email Address",
+              "messagePlaceholder": "Your Message",
+              "buttonText": "Send Message",
+              "successMessage": "Thank you for reaching out. We will respond within 24 hours."
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "NoirFooter1": {
+              "brandName": "NOIR",
+              "tagline": "DINING",
+              "logoImage": "/logo.png",
+              "address": "123 Riverside Avenue, Downtown, New York, NY 10001, USA",
+              "phone": "+1 000 000 000",
+              "email": "info@noirdining.com",
+              "navLinks": [
+                { "title": "HOME", "path": "#hero" },
+                { "title": "ABOUT US", "path": "#about" },
+                { "title": "OUR MENU", "path": "#menu" },
+                { "title": "OUR CHEFS", "path": "#chefs" },
+                { "title": "GALLERY", "path": "#gallery" },
+                { "title": "TESTIMONIALS", "path": "#testimonials" },
+                { "title": "BLOG", "path": "#blog" },
+                { "title": "CONTACT US", "path": "#contact" }
+              ],
+              "socials": [
+                { "name": "FACEBOOK", "url": "https://facebook.com" },
+                { "name": "INSTAGRAM", "url": "https://instagram.com" },
+                { "name": "TWITTER", "url": "https://twitter.com" },
+                { "name": "LINKEDIN", "url": "https://linkedin.com" },
+                { "name": "YOUTUBE", "url": "https://youtube.com" }
+              ],
+              "copyright": "© 2026 Noir Dining. All Rights Reserved.",
+              "poweredByText": "Powered by",
+              "poweredByName": "Lestow",
+              "poweredByUrl": "https://lestow.com"
+            }
+          }
+        }
+      }
+    }
+  }
+}
