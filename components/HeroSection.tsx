@@ -12,7 +12,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative w-full h-[75vh] min-h-[520px] sm:h-screen sm:min-h-[600px] flex items-start sm:items-center justify-center text-center px-5 sm:px-8 overflow-hidden"
+      className="relative w-full h-[75vh] min-h-[520px] sm:h-screen sm:min-h-[600px] flex items-center justify-center text-center px-5 sm:px-8 overflow-hidden"
     >
       <Image
         src={banner.backgroundImage}
@@ -22,9 +22,9 @@ export default function HeroSection() {
         unoptimized
         className="object-cover object-center sm:scale-105"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-black/35" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/25 to-black/35" />
 
-      <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center pt-28 pb-12 sm:py-16">
+      <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center justify-center py-16">
         <div className="flex items-center justify-center gap-2.5 sm:gap-3 mb-3 sm:mb-4">
           <span className="w-7 sm:w-16 h-[1px] bg-[#C5A059]" />
           <span className="text-[10px] sm:text-xs uppercase tracking-[0.25em] sm:tracking-[0.35em] text-[#C5A059] font-medium drop-shadow-sm">

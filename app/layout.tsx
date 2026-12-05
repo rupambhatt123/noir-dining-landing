@@ -30,10 +30,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${playfair.variable} ${jakarta.variable} scroll-smooth`}>
-      <body className="bg-[#070707] text-[#181818] font-sans antialiased overflow-x-hidden selection:bg-[#C5A059] selection:text-black">
-        <div className="max-w-[1440px] mx-auto bg-[#FAF6EE] min-h-screen flex flex-col">
+      <body className="bg-[#FAF6EE] text-[#181818] font-sans antialiased overflow-x-hidden selection:bg-[#C5A059] selection:text-black">
+        <div className="w-full min-h-screen flex flex-col">
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main className="flex-1 w-full">{children}</main>
           <Footer />
         </div>
       </body>

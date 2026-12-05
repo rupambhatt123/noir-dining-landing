@@ -32,14 +32,22 @@ export default function ContactSection() {
               <MapPin className="w-4 h-4 sm:w-5 sm:h-5 text-[#C5A059] shrink-0 mt-0.5" />
               <span>{contact.address}</span>
             </div>
-            <div className="flex items-center gap-2.5 sm:gap-3">
+
+            <a
+              href={`tel:${contact.phone.replace(/\s+/g, "")}`}
+              className="flex items-center gap-2.5 sm:gap-3 hover:text-[#C5A059] transition-colors w-fit"
+            >
               <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-[#C5A059] shrink-0" />
               <span>{contact.phone}</span>
-            </div>
-            <div className="flex items-center gap-2.5 sm:gap-3">
+            </a>
+
+            <a
+              href={`mailto:${contact.email}`}
+              className="flex items-center gap-2.5 sm:gap-3 hover:text-[#C5A059] transition-colors w-fit"
+            >
               <Mail className="w-4 h-4 sm:w-5 sm:h-5 text-[#C5A059] shrink-0" />
               <span>{contact.email}</span>
-            </div>
+            </a>
           </div>
         </div>
 

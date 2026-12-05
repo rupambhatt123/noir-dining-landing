@@ -195,8 +195,8 @@
                 { "id": 1, "title": "Signature Cocktail", "image": "/r.webp" },
                 { "id": 2, "title": "Appetizers Platter", "image": "/rm.webp" },
                 { "id": 3, "title": "Grand Dining Hall", "image": "/rm2.webp" },
-                { "id": 4, "title": "Artisanal Dessert", "image": "/rm3.webp" },
-                { "id": 5, "title": "Gourmet Main Course", "image": "/rm5.webp" },
+                { "id": 4, "title": "Artisanal Dessert", "image": "/hero.webp" },
+                { "id": 5, "title": "Gourmet Main Course", "image": "/s1.webp" },
                 { "id": 6, "title": "Velvet Lounge", "image": "/rm6.webp" }
               ]
             }
